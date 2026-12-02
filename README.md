@@ -35,6 +35,14 @@ The plugin includes:
 - **`/hooklistener:setup`**: signs in, finds where the project receives webhooks or sends emails, proves one works and notes how to test it again in CLAUDE.md.
 - **`hooklistener-cli` skill**: operating the `hooklistener` CLI (tunnels, `listen`, endpoints, replays, monitors).
 
+## Gemini CLI extension
+
+```bash
+gemini extensions install https://github.com/hooklistener/skills
+```
+
+Then run `/mcp auth hooklistener` and sign in with your browser.
+
 ## Skills for other agents
 
 Install with `skills.sh`:
