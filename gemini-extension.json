@@ -1,6 +1,6 @@
 {
   "name": "hooklistener",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Test webhooks, emails and real-time clients end to end: a public URL your agent can receive on, inspect and replay to localhost.",
   "mcpServers": {
     "hooklistener": {

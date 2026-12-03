@@ -1,0 +1,23 @@
+{
+  "name": "hooklistener",
+  "displayName": "Hooklistener",
+  "version": "1.0.1",
+  "description": "Test webhooks, emails and real-time clients end to end: a public URL your agent can receive on, inspect and replay to localhost. Connects the hosted Hooklistener MCP server (browser sign-in, no API key in any file) and adds skills for using it and the Hooklistener CLI.",
+  "author": {
+    "name": "Hooklistener",
+    "email": "support@hooklistener.com"
+  },
+  "homepage": "https://www.hooklistener.com/mcp/cursor",
+  "repository": "https://github.com/hooklistener/skills",
+  "license": "MIT",
+  "keywords": [
+    "hooklistener",
+    "webhooks",
+    "mcp",
+    "email-testing",
+    "websocket",
+    "testing"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "./.mcp.json"
+}

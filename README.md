@@ -43,6 +43,12 @@ gemini extensions install https://github.com/hooklistener/skills
 
 Then run `/mcp auth hooklistener` and sign in with your browser.
 
+## Cursor and Grok Build plugin
+
+This repository is also a plugin for Cursor (`.cursor-plugin/plugin.json`) and Grok Build (`.grok-plugin/plugin.json`). It adds the same MCP server and skills as the Claude Code plugin. After installing it, open the client's MCP settings, select `hooklistener` and sign in with your browser. A free account works.
+
+To add only the MCP server to Cursor, use the button on [hooklistener.com/mcp/cursor](https://www.hooklistener.com/mcp/cursor).
+
 ## Skills for other agents
 
 Install with `skills.sh`:
@@ -83,3 +89,13 @@ Bump `version` in `.claude-plugin/plugin.json` with every change to the plugin, 
 ```bash
 claude plugin validate . --strict
 ```
+
+## Network access and credentials
+
+- The plugin calls one host: `https://app.hooklistener.com/api/mcp`, the hosted Hooklistener MCP server.
+- Sign-in is OAuth in your browser. The plugin holds no API key or token, runs no hooks or scripts, and reads no local files.
+- The skills are Markdown instructions. The `hooklistener-cli` skill describes the separate [Hooklistener CLI](https://github.com/hooklistener/hooklistener-cli), which you install yourself.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
