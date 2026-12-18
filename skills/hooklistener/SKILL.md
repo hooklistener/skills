@@ -35,7 +35,7 @@ Hooklistener's servers can't reach the user's machine. To test a local handler:
 3. Give the user the `webhook_url`. Ask them to add it as a webhook destination in the provider's dashboard and send a test event. If you control the sender (the user's own service), send one yourself.
 4. `wait_for_request`, then replay to localhost as shown above.
 
-**Signature failures.** `verify_request_signature` checks a captured request against a signing secret. The handler needs the secret of the provider endpoint that points at Hooklistener, which usually isn't the production one. `diagnose_request` and `compare_requests` explain why one delivery failed and another worked.
+**Signature failures.** `verify_request_signature` checks a captured request against a signing secret. The handler needs the secret of the provider endpoint that points at Hooklistener, which usually isn't the production one. `diagnose_request` and `diff_requests` explain why one delivery failed and another worked.
 
 **Emails the app sends.** `create_inbox`, then start `wait_for_email` with `to` set to a unique plus-address (`<inbox-slug>+run-1@...`) *before* triggering the email. Sign up with that address and read `code` or `verification_link` from the result.
 

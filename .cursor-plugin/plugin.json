@@ -1,7 +1,7 @@
 {
   "name": "hooklistener",
   "displayName": "Hooklistener",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Test webhooks, emails and real-time clients end to end: a public URL your agent can receive on, inspect and replay to localhost. Connects the hosted Hooklistener MCP server (browser sign-in, no API key in any file) and adds skills for using it and the Hooklistener CLI.",
   "author": {
     "name": "Hooklistener",
